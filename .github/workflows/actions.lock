@@ -6,13 +6,13 @@ workflows:
     '.github/workflows/ci.yaml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.3.0'
+        - 'jdx/mise-action@v5.5.0'
         - 'technote-space/workflow-conclusion-action@v3.0.3'
     '.github/workflows/conventional-commits.yaml':
         - 'amannn/action-semantic-pull-request@v6.1.4'
     '.github/workflows/publish.yaml': []
     '.github/workflows/release.yaml':
-        - 'softprops/action-gh-release@v3.0.4'
+        - 'softprops/action-gh-release@v3.0.5'
     '.github/workflows/tag.yaml':
         - 'actions/checkout@v7.0.1'
         - 'smlx/ccv@v0.10.0'
@@ -32,9 +32,9 @@ dependencies:
         commit: 'sha1-66e72920af32222769c386d81f89656ebcb6d6d5'
         owner_id: 4038316
         repo_id: 220418983
-    'jdx/mise-action@v5.3.0':
-        ref: 'v5.3.0'
-        commit: 'sha1-924e7c586e33d7d4bae9c14e26c5d22e2beb6e78'
+    'jdx/mise-action@v5.5.0':
+        ref: 'v5.5.0'
+        commit: 'sha1-7e2b3c3d1450331892809a84e22e30e3f52c1e92'
         owner_id: 216188
         repo_id: 738284564
     'smlx/ccv@v0.10.0':
@@ -42,9 +42,9 @@ dependencies:
         commit: 'sha1-7318e2f25a52dcd550e75384b84983973251a1f8'
         owner_id: 861778
         repo_id: 336825259
-    'softprops/action-gh-release@v3.0.4':
-        ref: 'v3.0.4'
-        commit: 'sha1-8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
+    'softprops/action-gh-release@v3.0.5':
+        ref: 'v3.0.5'
+        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
         owner_id: 2242
         repo_id: 204253808
     'technote-space/workflow-conclusion-action@v3.0.3':

@@ -4,6 +4,6 @@
 #
 #    bazel run //:requirements.update
 #
-bazel-runfiles==2.5.1 \
-    --hash=sha256:33a31ef9912c57ef5df98db6797a7d4b6c700fd8912ccbbc23c92572c344f1e4
+bazel-runfiles==2.5.2 \
+    --hash=sha256:7fbed4623180272c3bb13ff97b71f044517a5aa8066cce3ae543f383007a3db4
     # via -r requirements.in
